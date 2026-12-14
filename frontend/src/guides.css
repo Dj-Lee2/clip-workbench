@@ -1,0 +1,63 @@
+.production-guide { max-width: 1060px; margin: 0 auto; color: var(--ink); overflow-wrap: anywhere; }
+.production-guide p { line-height: 1.75; }
+.guide-heading { margin-bottom: 24px; }
+.guide-heading h1 { margin-bottom: 8px; }
+.guide-heading p, .guide-small, .guide-source-note, .guide-layout figcaption { color: var(--muted); }
+.production-guide > section { margin-bottom: 32px; }
+.production-guide h2 { font-size: 20px; line-height: 1.5; margin: 0 0 12px; }
+.production-guide h3 { font-size: 15px; line-height: 1.65; margin: 0 0 6px; }
+.guide-source { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.guide-source h2 { font-size: 18px; margin: 6px 0; }
+.guide-source p { margin: 0; }
+.guide-source-note { flex-basis: 100%; font-size: 13px; }
+.guide-tag { color: var(--primary); font-size: 12px; font-weight: 700; }
+.guide-breakdown { display: grid; grid-template-columns: 240px minmax(0,1fr); gap: 28px; align-items: start; }
+.guide-layout { margin: 0; }
+.guide-layout-frame { position: relative; width: 100%; aspect-ratio: 9 / 16; background: #000; border-radius: 8px; overflow: hidden; container-type: inline-size; }
+.guide-diagram-title { position: absolute; top: 12%; left: 4%; right: 4%; text-align: center; color: #fff; font-size: 7cqw; font-weight: 800; line-height: 1.4; }
+.guide-diagram-title strong { display: block; color: #ffff00; font-size: 6.6cqw; }
+.guide-diagram-scene { position: absolute; top: 29%; left: 0; right: 0; aspect-ratio: 4 / 3; background: #e9eef4; overflow: hidden; }
+.guide-diagram-book { position: absolute; left: 21%; top: 16%; width: 19%; height: 35%; border: 3px solid #335d91; background: #6b96c9; border-radius: 3px 8px 8px 3px; transform: rotate(-12deg); }
+.guide-diagram-bin { position: absolute; right: 15%; top: 17%; width: 29%; height: 47%; border: 3px solid #a75a27; background: #e5a770; border-radius: 5px; }
+.guide-diagram-bin::after { content: ''; display: block; width: 70%; height: 8%; background: #62391e; margin: 20% auto; }
+.guide-diagram-label { position: absolute; bottom: 23%; width: 100%; text-align: center; color: #334155; font-size: 5cqw; }
+.guide-diagram-caption { position: absolute; bottom: 3%; left: 10%; right: 10%; text-align: center; background: #000; color: #ffff00; padding: 3px; font-size: 6cqw; font-weight: 700; }
+.guide-layout figcaption { margin-top: 10px; font-size: 12px; line-height: 1.7; }
+.guide-observations { margin: 0 0 24px; padding: 0; list-style: none; }
+.guide-observations li { display: grid; gap: 5px; margin-bottom: 14px; line-height: 1.7; }
+.guide-observations strong { font-size: 14px; }
+.guide-observations span { font-size: 14px; }
+.guide-small { font-size: 13px; }
+.guide-timestamps { list-style: none; padding: 0; margin: 0; }
+.guide-timestamps li { display: grid; gap: 5px; margin-bottom: 14px; line-height: 1.7; font-size: 13px; }
+.guide-time { font-variant-numeric: tabular-nums; color: var(--primary); font-size: 13px; font-weight: 700; }
+.guide-workflow { padding-left: 25px; }
+.guide-workflow > li { padding: 0 0 18px 8px; }
+.guide-workflow > li::marker { color: var(--primary); font-weight: 700; }
+.guide-workflow p { margin: 5px 0; font-size: 14px; }
+.guide-deliverable { padding-left: 12px; border-left: 3px solid var(--line); color: var(--muted); }
+.guide-scenes { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+.guide-scenes li { display: grid; grid-template-columns: 70px minmax(0,1fr); gap: 14px; border-bottom: 1px solid var(--line); padding: 16px 0; }
+.guide-scenes p { margin: 3px 0; font-size: 14px; }
+.guide-worksheets { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 24px; }
+.guide-worksheet { min-width: 0; }
+.guide-worksheet label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 8px; }
+.guide-worksheet textarea { display: block; width: 100%; min-height: 240px; margin-bottom: 10px; resize: vertical; font-size: 14px; line-height: 1.7; }
+.guide-copy-status { min-height: 24px; margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.guide-start { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 24px; }
+.guide-defaults { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 15px; padding: 16px 0; margin: 0; }
+.guide-defaults dt { font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+.guide-defaults dd { margin: 0; font-size: 14px; line-height: 1.65; }
+.production-guide .button { min-height: 44px; min-width: 44px; white-space: normal; text-align: center; }
+.preset-guide-link { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 6px 0; font-size: 12px; color: var(--muted); }
+.preset-guide-link a { display: inline-flex; align-items: center; min-height: 44px; color: var(--primary); font-weight: 600; }
+@media (max-width: 700px) {
+ .guide-breakdown { grid-template-columns: 1fr; gap: 20px; }
+ .guide-layout { width: min(220px,100%); margin: 0 auto; }
+ .guide-worksheets { grid-template-columns: 1fr; }
+ .guide-defaults { grid-template-columns: 1fr; }
+ .guide-source, .guide-start { padding: 16px; }
+ .production-guide h2 { font-size: 18px; }
+ .guide-scenes li { grid-template-columns: 1fr; gap: 5px; }
+ .preset-guide-link { gap: 8px; flex-wrap: wrap; }
+}

@@ -1,0 +1,39 @@
+클립작업실 — 외부 구성요소 안내
+
+이 패키지는 사용자를 위해 새로 작성한 작업실 코드와 브라우저 UI를 포함합니다.
+CapCut 공식 제품이나 원본 영상에 소개된 유료 프로그램의 배포본이 아닙니다.
+
+동봉한 구성요소
+- 브라우저 UI: React, React DOM, scheduler, Phosphor Icons 및 로컬 한글 웹폰트.
+  개별 라이선스 전문은 licenses/ 및 clipworkbench/static/Noto-Sans-KR-LICENSE.txt에 있습니다.
+
+첫 설치 때 다운로드하는 구성요소
+- Linux 설치는 requirements-linux.lock의 정확한 버전과 SHA256으로 확인합니다.
+  requirements-windows.lock은 Windows 의존성 목록 참고용이며 Windows 실행 패키지는 이 공개본에 포함하지 않습니다.
+- FastAPI, Uvicorn, yt-dlp, imageio-ffmpeg, Pillow, pyCapCut 및 전이 의존성은
+  공식 PyPI 저장소에서 앱 폴더의 전용 Python으로 설치합니다.
+- pyCapCut 0.0.4는 설치 메타데이터의 License가 UNKNOWN이고 조회한 원본
+  저장소에도 라이선스가 지정되어 있지 않습니다. MIT 등의 재배포 권한이
+  있다고 주장하지 않습니다. 이 실행 패키지에는 pyCapCut 라이브러리 소스를
+  동봉하지 않으며 설치 동의 뒤 원본 배포처에서 내려받습니다.
+  원본: https://github.com/GuanYixuan/pyCapCut/tree/0.0.4
+- Google Cloud 음성 인증에 사용하는 cryptography 50.0.2와 전이 의존성
+  cffi 2.1.1, pycparser 3.12도 플랫폼별 잠금 파일로 설치합니다.
+  설치 배포물의 라이선스 표기: cryptography는 Apache-2.0 OR BSD-3-Clause,
+  cffi는 MIT-0, pycparser는 BSD-3-Clause입니다. 전문은 전용 Python 환경의
+  각 패키지 .dist-info/licenses/에 포함되며 이 앱의 소스로 재포장하지 않습니다.
+- FFmpeg 바이너리는 imageio-ffmpeg 배포물의 라이선스와 고지를 따릅니다.
+  이 공개 스냅샷에 FFmpeg 바이너리를 재포장하지 않습니다.
+- 공개 재배포·판매를 하려면 각 구성요소의 배포 조건을 별도로 확인해야 합니다.
+
+자막·제목 글꼴
+- 프리셋에서 고를 수 있는 Pretendard Bold, Black Han Sans(검은고딕), Do Hyeon(도현),
+  Jua(주아)를 원본 그대로 포함합니다. 모두 SIL Open Font License 1.1이며 라이선스
+  전문과 출처·SHA-256은 clipworkbench/static/assets/fonts/render/에 함께 있습니다.
+- 기본 글꼴(기본 고딕)은 운영체제의 한글 글꼴을 읽어 쓰며 재포장하지 않습니다.
+
+생성물
+- 기능 확인용 예제 영상과 기본 배경·레이아웃은 이 앱이 직접 생성합니다.
+- 사용자가 선택한 영상·음원·폰트의 권리는 해당 원본의 조건을 따릅니다.
+- CapCut 초안은 외부 라이브러리 형식에 의존하므로 실제 사용 중인 CapCut에서
+  열기와 편집 가능 여부를 확인해야 합니다. Pro 결제 여부와는 별도 검증입니다.
